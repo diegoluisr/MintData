@@ -1,0 +1,8 @@
+.cache/
+.claude/
+.ruff_cache/
+.venv/
+openspec/
+downloaded_files/
+latest_logs/
+workspace.code-workspace
