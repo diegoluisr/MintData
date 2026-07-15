@@ -1,8 +1,11 @@
 .cache/
 .claude/
+.pytest_cache/
 .ruff_cache/
 .venv/
 openspec/
+scrape/
 downloaded_files/
 latest_logs/
 workspace.code-workspace
+**/__pycache__/
